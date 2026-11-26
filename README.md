@@ -8,7 +8,6 @@ I build websites for small businesses and games, mostly with React, Next.js, Vue
 > Want to know what I'm currently working on?\
 > Here is where my time goes these days.
 >
-> - [ ] [`GTAMind`](https://github.com/GTAMind) is a GTA roleplay server on FiveM, with custom scripts, UIs and game systems
 >   - → Most of my free time goes here
 > - [ ] [`JungleUHC`](https://github.com/JungleUHC) is a Minecraft UHC server
 > - [x] [`alexandre.dlm-studio.fr`](https://alexandre.dlm-studio.fr/) is my portfolio, built with Vue.js
